@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Mapa OpenStreetMap -->
+    <org.osmdroid.views.MapView
+        android:id="@+id/mapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="true" />
+
+    <!-- Indicador de carga -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:visibility="gone" />
+
+    <!-- Mensaje de estado -->
+    <TextView
+        android:id="@+id/textViewStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="Toca el mapa para agregar un marcador"
+        android:textColor="@color/primary_text"
+        android:textSize="14sp"
+        android:background="@drawable/status_background"
+        android:padding="8dp"
+        android:visibility="visible" />
+
+    <!-- Botón para agregar marcador en el centro -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonAddCenterMarker"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="16dp"
+        android:text="Agregar Marcador Aquí"
+        android:textSize="12sp"
+        android:backgroundTint="@color/primary_color"
+        android:textColor="@android:color/white"
+        android:visibility="visible" />
+
+    <!-- Botón para borrar todos los marcadores -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonDeleteAllMarkers"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginBottom="16dp"
+        android:layout_marginRight="16dp"
+        android:text="Borrar Todos"
+        android:textSize="12sp"
+        android:backgroundTint="@color/marker_color"
+        android:textColor="@android:color/white"
+        android:visibility="visible" />
+
+</RelativeLayout>
